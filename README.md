@@ -1,3 +1,7 @@
+[![Watch the course preview on YouTube](https://img.youtube.com/vi/mj3oN-0mmBo/maxresdefault.jpg)](https://youtu.be/mj3oN-0mmBo)
+
+**Watch the 90-second course preview on YouTube:** https://youtu.be/mj3oN-0mmBo
+
 # AI and ML with Python Mastery: 50 runnable notebooks, from first line of Python to deployed LLM apps
 
 **One structured path from "I have never coded" to "I can build, evaluate, explain, deploy and defend a machine learning system in an interview."**
